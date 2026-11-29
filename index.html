@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#100d24" />
+    <title>Happy Birthday, Bestie! ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./files/style.css" />
+  </head>
+  <body>
+    <div class="reading-progress" id="readingProgress"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Birthday page home"
+        ><span class="brand-mark">✦</span> A LITTLE MAGIC</a
+      >
+      <span class="top-note">JUST FOR YOU</span>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="eyebrow">
+          <span class="sparkle">✧</span> TODAY IS ALL ABOUT YOU
+          <span class="sparkle">✧</span>
+        </div>
+        <h1>Happy Birthday,<br /><em>Magi!</em></h1>
+        <p class="hero-copy">
+          The world got a little brighter the day you arrived.<br
+            class="desktop-break"
+          />
+          Here's a tiny corner of the internet celebrating <strong>YOU</strong>.
+        </p>
+        <button class="surprise-button" id="surpriseBtn">
+          <span>✉</span> Open your surprise <span class="button-arrow">↗</span>
+        </button>
+        <div class="scroll-cue"><span></span> SCROLL TO FEEL THE LOVE</div>
+        <div class="hero-orbit orbit-a"></div>
+        <div class="hero-orbit orbit-b"></div>
+        <div class="hero-star star-a">✦</div>
+        <div class="hero-star star-b">✧</div>
+        <div class="hero-star star-c">✴</div>
+      </section>
+
+      <section class="message-section section-wrap reveal" id="message">
+        <div class="section-kicker">A NOTE FROM THE HEART</div>
+        <div class="message-card">
+          <div class="quote-mark">“</div>
+          <p class="message-text">
+            Some people make ordinary days feel extraordinary. You're one of
+            those rare people. Thank you for the laughs, the memories, the
+            random conversations, and for being wonderfully, unapologetically
+            you.
+          </p>
+          <div class="signature">With lots of love <span>♡</span></div>
+        </div>
+      </section>
+
+      <section class="reasons-section section-wrap">
+        <div class="section-kicker">A FEW REASONS YOU'RE THE BEST</div>
+        <h2>Never forget how <em>special</em> you are.</h2>
+        <div class="reason-grid">
+          <article class="reason-card reveal reveal-up">
+            <span class="reason-icon">☀</span>
+            <h3>Your energy</h3>
+            <p>You bring sunshine into rooms without even trying.</p>
+          </article>
+          <article class="reason-card reveal reveal-up">
+            <span class="reason-icon">☁</span>
+            <h3>Your heart</h3>
+            <p>You make people feel seen, valued, and understood.</p>
+          </article>
+          <article class="reason-card reveal reveal-up">
+            <span class="reason-icon">✷</span>
+            <h3>Your madness</h3>
+            <p>Life is never boring when you're part of the story.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="memory-section section-wrap">
+        <div class="section-kicker">LITTLE MOMENTS, BIG MEMORIES</div>
+        <h2>Our story, in <em>snapshots.</em></h2>
+        <p class="section-subtitle">
+          Swap these cards with your favourite photos together.
+        </p>
+        <div class="memory-grid">
+          <figure class="memory memory-one reveal reveal-left">
+            <div class="memory-photo">
+              <img
+                src="./files/images/bestie-01.jpg"
+                alt="Birthday girl's portrait"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>the unforgettable days <span>♡</span></figcaption>
+          </figure>
+          <figure class="memory memory-two reveal reveal-up">
+            <div class="memory-photo">
+              <img
+                src="./files/images/bestie-02.jpg"
+                alt="A happy memory"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>the little adventures <span>♡</span></figcaption>
+          </figure>
+          <figure class="memory memory-three reveal reveal-right">
+            <div class="memory-photo">
+              <img
+                src="./files/images/bestie-03.jpg"
+                alt="A full-length memory"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>the laughs that stay <span>♡</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wish-section">
+        <div class="wish-glow"></div>
+        <div class="section-kicker">YOUR NEXT CHAPTER STARTS NOW</div>
+        <h2>May this year bring you<br /><em>everything beautiful.</em></h2>
+        <p>
+          More adventures. More reasons to smile. More dreams coming true.<br />And
+          a hundred little moments that remind you how loved you are.
+        </p>
+        <div class="wish-stamp">MAKE A<br />WISH <span>✦</span></div>
+        <button class="wish-button" id="wishBtn">
+          Send a wish into the universe <span>✧</span>
+        </button>
+      </section>
+    </main>
+
+    <footer>
+      <span>MADE FOR MY FAVOURITE HUMAN</span><span class="footer-heart">♥</span
+      ><span>HAPPY BIRTHDAY, BESTIE</span>
+    </footer>
+
+    <div
+      class="modal"
+      id="surpriseModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-card">
+        <button class="modal-close" id="closeModal" aria-label="Close">
+          ×
+        </button>
+        <div class="modal-icon">💌</div>
+        <div class="section-kicker">A LITTLE REMINDER</div>
+        <h2 id="modalTitle">
+          You are loved.<br /><em>More than you know.</em>
+        </h2>
+        <p>
+          Whatever this new year brings, I hope you meet it with courage,
+          laughter, and that beautiful spark that makes you YOU. Keep shining,
+          bestie. The best chapters are still ahead. ✨
+        </p>
+        <div class="signature">Forever cheering for you ♡</div>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status">Your wish is on its way ✨</div>
+    <script src="./files/script.js"></script>
+  </body>
+</html>
